@@ -1,2 +1,5 @@
-# noob_data_sc
-Homework
+# My Data Science Projects
+
+## Projects:
+
+* [Project 0.Game: Guess the number]
