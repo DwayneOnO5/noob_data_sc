@@ -2,4 +2,4 @@
 
 ## Projects:
 
-* [Project 0.Game: Guess the number]
+* [Project 0.Game: Guess the number] - This is a very basic program 
