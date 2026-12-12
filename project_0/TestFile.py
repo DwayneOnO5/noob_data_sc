@@ -4,14 +4,14 @@ number = np.random.randint(1, 101)
 count = 0
 while True:
     count += 1
-    predict_number = int(input("Угадай число от 1 до 100: 50"))
+    predict_number = int(input("Guess the number from 1 to 100: "))
     
     if predict_number > number:
-        print("Число должно быть меньше!")
+        print("The number has to be less")
 
     elif predict_number < number:
-        print("Число должно быть больше!")
+        print("The number has to be bigger")
         
     else:
-        print(f"Вы угадали число! Это число = {number}, за {count} попыток")
+        print(f"You guessed the number correctly! This number = {number}, it took you {count} tries")
         break
